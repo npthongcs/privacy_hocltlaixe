@@ -1,9 +1,9 @@
 # Chính sách quyền riêng tư
 
-**Ứng dụng:** Ôn Thi Lý Thuyết Bằng Lái
-**Nhà phát triển:** Thong Nguyen
-**Liên hệ:** npthongcs@gmail.com
-**Cập nhật lần cuối:** 16/12/2026 (thêm số liệu ẩn danh Firebase)
+- **Ứng dụng:** Ôn Thi Lý Thuyết Bằng Lái
+- **Nhà phát triển:** Thong Nguyen
+- **Liên hệ:** npthongcs@gmail.com
+- **Cập nhật lần cuối:** 16/12/2026
 
 Cảm ơn bạn đã dùng Ôn Thi Lý Thuyết Bằng Lái. Ứng dụng được làm để bạn ôn thi lý thuyết lái xe, không cần tài khoản và không thu thập thông tin cá nhân của bạn. Văn bản này giải thích ngắn gọn ứng dụng xử lý dữ liệu như thế nào.
 
